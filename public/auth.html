@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In / Join — Kith Social</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container">
+    <div class="auth-wrapper">
+      <div class="card">
+        <div class="tabs" style="width:100%;margin-bottom:1.15rem;">
+          <button class="tab-btn active" id="tab-login" type="button">Sign In</button>
+          <button class="tab-btn" id="tab-register" type="button">Create Account</button>
+        </div>
+
+        <div id="auth-error" class="alert alert-error" style="display:none;"></div>
+
+        <form id="login-form" class="stack">
+          <div class="field">
+            <label for="login-identifier">Email or Username</label>
+            <input class="input" id="login-identifier" type="text" required placeholder="maya@kith.social or maya_lin" />
+          </div>
+          <div class="field">
+            <label for="login-password">Password</label>
+            <input class="input" id="login-password" type="password" required placeholder="Enter password" />
+          </div>
+          <button class="btn btn-primary" type="submit">Sign In</button>
+          <button class="btn btn-outline btn-sm" id="demo-fill-btn" type="button">
+            Fill Demo Account (maya@kith.social)
+          </button>
+        </form>
+
+        <form id="register-form" class="stack" style="display:none;">
+          <div class="field">
+            <label for="reg-name">Display Name</label>
+            <input class="input" id="reg-name" type="text" required minlength="2" placeholder="Jordan Lee" />
+          </div>
+          <div class="field">
+            <label for="reg-username">Username</label>
+            <input class="input" id="reg-username" type="text" required pattern="[A-Za-z0-9_]{3,24}" placeholder="jordan_lee" />
+          </div>
+          <div class="field">
+            <label for="reg-email">Email</label>
+            <input class="input" id="reg-email" type="email" required placeholder="jordan@example.com" />
+          </div>
+          <div class="field">
+            <label for="reg-bio">Short Bio (optional)</label>
+            <input class="input" id="reg-bio" type="text" maxlength="160" placeholder="Building things on the web" />
+          </div>
+          <div class="field">
+            <label for="reg-password">Password (min 6 characters)</label>
+            <input class="input" id="reg-password" type="password" required minlength="6" placeholder="Create password" />
+          </div>
+          <button class="btn btn-primary" type="submit">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

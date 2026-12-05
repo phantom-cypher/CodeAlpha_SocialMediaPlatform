@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kith Social — Feed</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container feed-layout">
+    <section class="stack">
+      <div class="feed-toolbar">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" id="tab-all" type="button">For You</button>
+          <button class="tab-btn" id="tab-following" type="button">Following</button>
+        </div>
+        <div style="min-width:220px;flex:1;max-width:300px;">
+          <input class="input" id="feed-search" type="search" placeholder="Search posts or @people..." />
+        </div>
+      </div>
+
+      <div id="composer-slot"></div>
+      <div id="feed-posts" class="stack"></div>
+    </section>
+
+    <aside class="stack">
+      <div id="me-card"></div>
+      <div class="card">
+        <h3 style="margin:0 0 0.75rem;font-size:1rem;">Discover People</h3>
+        <div id="people-list"></div>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/js/feed.js"></script>
+</body>
+</html>
